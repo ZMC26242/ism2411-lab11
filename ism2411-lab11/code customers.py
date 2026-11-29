@@ -41,3 +41,35 @@ for key in customer:
 
 # Using .items() allows us to access both the key and its value.
 # Iterating without .items() only gives us the keys.
+# Exercise 5 - Lookup table
+
+tier_discounts = {
+    "bronze": 0,
+    "silver": .05,
+    "gold": .10,
+    "platinum": .15
+}
+
+tier = customer["tier"]
+discount = tier_discounts.get(tier, 0)
+
+purchase = 200
+final_price = purchase * (1 - discount)
+
+print("Tier:", tier)
+print(f"Discount: {discount:.0%}")
+print(f"Final price: ${final_price:.2f}")
+# Exercise 6 - List of dictionaries
+
+customers = [
+    {"name": "Alice", "tier": "platinum"},
+    {"name": "Bob", "tier": "gold"},
+    {"name": "Charlie", "tier": "silver"}
+]
+
+for person in customers:
+    tier = person["tier"]
+    discount = tier_discounts.get(tier, 0)
+    discount_amount = 300 * discount
+
+    print(f"{person['name']}: {tier}, Discount: ${discount_amount:.2f}")
