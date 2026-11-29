@@ -1,4 +1,16 @@
 # Exercise 1 - One customer
+# Reflection Questions
+#
+# 1. I would use .get() when working with data that may have missing
+# information, such as incomplete customer records. I would use bracket
+# notation when a key is required and its absence indicates a problem.
+# My rule of thumb is to use .get() for optional information and bracket
+# notation for required information.
+#
+# 2. Building a summary dictionary reminds me of using a PivotTable or
+# the SUMIF function in Excel to group and summarize data. Python can
+# be more useful for large datasets because it allows me to automate
+# calculations and process data without manually updating spreadsheets.
 
 customer = {
     "name": "Alice",
