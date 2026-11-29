@@ -83,3 +83,21 @@ for person in customers:
     for product, details in catalog.items():
         if details["stock"] < 20:
             print(f"Low stock alert: {product} - {details['stock']} remaining")
+            # Exercise 8 - Sales by region
+
+transactions = [
+    {"region": "South", "amount": 300},
+    {"region": "North", "amount": 150},
+    {"region": "South", "amount": 200}
+]
+
+summary = {}
+
+for transaction in transactions:
+    region = transaction["region"]
+    amount = transaction["amount"]
+
+    summary[region] = summary.get(region, 0) + amount
+
+for region in sorted(summary):
+    print(f"{region}: ${summary[region]:.2f}")
